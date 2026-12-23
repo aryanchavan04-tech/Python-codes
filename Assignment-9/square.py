@@ -3,3 +3,4 @@ def square(n):
 
 num = int(input("Enter a number: "))
 square(num)
+
