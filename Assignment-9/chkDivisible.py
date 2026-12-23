@@ -6,3 +6,4 @@ def check_divisible(n):
 
 num = int(input("Enter a number: "))
 check_divisible(num)
+
