@@ -3,3 +3,4 @@ def cube(n):
 
 num = int(input("Enter a number: "))
 cube(num)
+
